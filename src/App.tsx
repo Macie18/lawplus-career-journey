@@ -379,7 +379,7 @@ function LandingPage({ onEnter }: { onEnter: () => void }) {
             </div>
             <div className="flex items-center gap-2 group">
               <span className="w-2 h-2 rounded-full bg-natural-olive/40 group-hover:scale-125 transition-transform" />
-              <span>AI 工具深度拥护者</span>
+              <span>AI工具拥护者</span>
             </div>
             <div className="flex items-center gap-2 group">
               <span className="w-2 h-2 rounded-full bg-natural-olive/40 group-hover:scale-125 transition-transform" />
@@ -387,7 +387,7 @@ function LandingPage({ onEnter }: { onEnter: () => void }) {
             </div>
             <div className="flex items-center gap-2 group">
               <span className="w-2 h-2 rounded-full bg-natural-olive/40 group-hover:scale-125 transition-transform" />
-              <span>世界17国冒险家</span>
+              <span>世界17国小小冒险家</span>
             </div>
           </div>
 
@@ -999,11 +999,11 @@ function Section4Masterclass() {
                   <button className="text-[9px] font-bold text-[#EE6723] border border-[#EE6723]/30 px-3 py-1 rounded-full">关注</button>
                 </div>
                 
-                <h4 className="text-sm font-bold leading-relaxed text-natural-ink italic">【法律人的自我革命】在法嘉大师班学习的一点点感悟 ⚖️</h4>
+                <h4 className="text-sm font-bold leading-relaxed text-natural-ink italic">一堂课打破我作为打工人的认知边界 ⚖️</h4>
                 
                 <div className="space-y-2">
                   <p className="text-[11px] text-natural-ink leading-relaxed">
-                    面对"卷"得不行的法律职场，我们也曾感到迷茫。Ruby老师说，找到自己的Personality比卷简历更重要。
+                    1️⃣ 面试时，老板在想什么？我们总在A4纸上塞满"高大上"的项目经历，但无论怎么包装，这些久经职场的前辈们总能一眼看出我们的弱点。
                   </p>
                   <p className="text-[11px] text-natural-ink leading-relaxed">
                     不再为了孔乙己的长衫而束缚自己，去探索 AI + Law 的边界，去寻找那些不被定义的可能性...
